@@ -1,0 +1,26 @@
+WHOLESALE CUSTOMER SEGMENTATION AND LINE FITTING
+Dataset: Wholesale customers data.csv
+Original observations: 440; cleaned observations: 440
+Grocery mean: 7951.28; median: 4755.50; SD: 9503.16
+Grocery skewness: 3.5874; log skewness: -0.6749
+Grocery–Detergents_Paper Pearson r: 0.9246 (full-data descriptive association)
+Selected k: 2; mean silhouette: 0.2933
+Davies–Bouldin: 1.3484; Calinski–Harabasz: 154.1053
+Cluster sizes: {1: 204, 2: 148}
+Clustering training n: 352; held-out n: 88
+Held-out silhouette: 0.2843
+Five unseen cluster assignments: {'P1': 1, 'P2': 2, 'P3': 1, 'P4': 2, 'P5': 2}
+Regression training n: 352; test n: 88
+Regression equation: y = -798.9899 + 0.468740 × Grocery
+Test R²: 0.7391; MAE: 1109.91; RMSE: 1682.87
+Training-set five-fold CV mean R²: 0.7774
+Negative test predictions: 19
+Nominal 95% individual prediction interval coverage on test: 95.45%
+Breusch–Pagan p-value: 4.48377e-12
+
+Interpretation cautions:
+K-means groups are exploratory, not verified customer classes. The two displayed features are a projection of six-feature clustering. Back-transformed centres are geometric-like centres, not arithmetic means.
+Conventional OLS prediction intervals assume independent errors with constant variance and normality; heteroskedasticity can make their coverage uneven. Negative predictions and limits are not physically meaningful.
+The predictor was chosen after exploratory inspection of the dataset; the split is not independent of that choice.
+The regression shows association, not causation; errors may vary with spending level.
+Expenditure units are left as supplied by the dataset; no currency is assumed.

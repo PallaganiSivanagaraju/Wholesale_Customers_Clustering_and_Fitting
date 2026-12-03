@@ -1,0 +1,2 @@
+test_interval_coverage,covered_count,test_n,breusch_pagan_p_value
+0.9545454545454546,84,88,4.483767164037288e-12

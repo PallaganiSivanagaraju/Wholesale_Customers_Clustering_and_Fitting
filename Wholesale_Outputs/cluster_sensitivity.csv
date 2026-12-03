@@ -1,0 +1,5 @@
+comparison,adjusted_rand_index,silhouette
+log_scaled_seed_7,1.0,0.2933484668145397
+log_scaled_seed_21,1.0,0.2933484668145397
+log_scaled_seed_99,0.9773277520696448,0.29264145186834906
+raw_scaled_same_k,0.061919065301199123,0.6633634943797939
