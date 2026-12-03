@@ -79,14 +79,3 @@ The clustering results show relatively weak separation and sensitivity to data t
 
 The analysis identifies two commercially interpretable customer segments and a strong positive relationship between grocery and detergent expenditure. The findings support exploratory customer segmentation and aggregate inventory planning, although further validation is required before operational implementation.
 
-## Author
-
-Student Name: [Your Name]
-
-Student ID: [Your Student ID]
-
-## Assignment
-
-Clustering and Fitting – Report (20%)
-
-University of Hertfordshire
